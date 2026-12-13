@@ -57,54 +57,56 @@ function ExperienceCard({ experience, index }: { experience: Experience; index: 
                 </div>
               </div>
               <div className="flex items-center gap-2 pl-11">
-                <span className="text-sm text-zinc-400 font-light">{experience.role}</span>
+                <span className="text-sm text-zinc-300 font-normal">{experience.role}</span>
                 <span className="w-1 h-1 rounded-full bg-zinc-700" />
-                <span className="text-[9px] font-mono text-zinc-500 uppercase tracking-wider">{experience.category}</span>
+                <span className="text-[11px] font-mono text-zinc-400 uppercase tracking-wider">{experience.category}</span>
               </div>
             </div>
 
             <div className="flex items-center gap-3 pl-11 md:pl-0">
-              <span className="text-[10px] font-mono text-zinc-500 uppercase tracking-wider bg-zinc-900/80 border border-zinc-800/80 px-3 py-1 rounded-full">
+              <span className="text-[11px] font-mono text-zinc-300 uppercase tracking-wider bg-zinc-900/80 border border-zinc-800 px-3 py-1 rounded-full">
                 {experience.period}
               </span>
-              <a
-                href={experience.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-7 h-7 rounded-full border border-zinc-800 flex items-center justify-center text-zinc-500 hover:text-white hover:border-zinc-600 transition-all duration-300"
-              >
-                <ExternalLink size={11} />
-              </a>
+              {experience.link && (
+                <a
+                  href={experience.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-7 h-7 rounded-full border border-zinc-800 flex items-center justify-center text-zinc-500 hover:text-white hover:border-zinc-600 transition-all duration-300"
+                >
+                  <ExternalLink size={11} />
+                </a>
+              )}
             </div>
           </div>
 
           {/* Description */}
           <div className="pl-0 md:pl-11 space-y-4">
-            <p className="text-sm text-zinc-400 font-light leading-relaxed">
+            <p className="text-sm text-zinc-300 font-normal leading-relaxed">
               {isExpanded ? experience.longDescription : experience.description}
             </p>
 
             <button
               onClick={() => setIsExpanded(!isExpanded)}
-              className="flex items-center gap-1.5 text-[9px] font-mono uppercase tracking-wider text-zinc-500 hover:text-white transition-colors duration-300"
+              className="flex items-center gap-1.5 text-[11px] font-mono uppercase tracking-wider text-zinc-400 hover:text-white transition-colors duration-300"
             >
               {isExpanded ? (
                 <>
-                  <ChevronUp size={10} /> [ Collapse ]
+                  <ChevronUp size={12} /> [ Collapse ]
                 </>
               ) : (
                 <>
-                  <ChevronDown size={10} /> [ Read Full Scope ]
+                  <ChevronDown size={12} /> [ Read Full Scope ]
                 </>
               )}
             </button>
 
             {/* Tech tags */}
-            <div className="flex flex-wrap gap-1.5 pt-2">
+            <div className="flex flex-wrap gap-2 pt-2">
               {experience.tech.map(t => (
                 <span
                   key={t}
-                  className="bg-zinc-900/80 border border-zinc-800/60 px-2.5 py-1 rounded-md text-[8px] font-mono text-zinc-400 uppercase tracking-wider hover:text-zinc-200 hover:border-zinc-700 transition-colors duration-300"
+                  className="bg-zinc-900/90 border border-zinc-800 px-3 py-1 rounded-md text-xs font-mono text-zinc-300 tracking-wide hover:text-white hover:border-zinc-700 transition-colors duration-300"
                 >
                   {t}
                 </span>

@@ -59,16 +59,42 @@ export const skills: Skill[] = [
 
 export const experiences: Experience[] = [
   {
+    id: 3,
+    company: "HNG",
+    role: "Backend Engineering Intern",
+    period: "Jan 1, 2025 — Feb 2025",
+    description:
+      "Backend engineering, relational database architecture, REST API development, and query performance optimization.",
+    longDescription:
+      "Engineered and wired REST API endpoints to backend services and relational database operations in PostgreSQL, implementing request validation, business logic, and structured error handling. Focused on database performance and reliability—designing schemas, managing migrations and data relationships, applying indexing and query optimization, and implementing connection pooling and caching strategies to reduce repetitive queries and improve response times. Troubleshot API bottlenecks and contributed to engineering tasks using modular architecture, clean code principles, and collaborative Git workflows.",
+    tech: ["PostgreSQL", "SQL", "REST APIs", "Git"],
+    link: "",
+    category: "Backend Engineering",
+  },
+  {
     id: 1,
     company: "Axile",
     role: "Software Engineer",
-    period: "2025 — Present",
+    period: "Dec 2025 — May 2026",
     description: "Event ticketing web application frontend.",
     longDescription:
       "An event ticketing platform where I engineered the frontend web application. Built responsive, fast-loading user interfaces using Next.js and integrated with backend services to ensure a seamless and reliable booking process for users during live ticket drops.",
     tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     link: "https://axile.ng",
     category: "Frontend Development",
+  },
+  {
+    id: 2,
+    company: "Exquis App Factory",
+    role: "Full Stack Software Engineer",
+    period: "Sep 2026 — Present",
+    description:
+      "Full-stack engineering, backend systems, and technical consulting across internal products and client engagements.",
+    longDescription:
+      "Engineering internal tools, applications, and backend systems using Go, Python, and TypeScript—developing APIs, implementing core business logic, and debugging complex technical issues across internal software products and engineering workflows. Beyond hands-on development, I participate in technical consulting calls to translate client requirements into practical solutions, conduct technical interviews to evaluate engineering candidates, and refine technical CVs to align candidate experience with role requirements.",
+    tech: ["Go", "Python", "TypeScript"],
+    link: "",
+    category: "Full Stack & Consulting",
   },
 ]
 
@@ -137,4 +163,4 @@ export const projects: Project[] = [
     duration: "1 month",
     team: "Backend Engineer",
   },
-]
+]
