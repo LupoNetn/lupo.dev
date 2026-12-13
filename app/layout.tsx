@@ -15,8 +15,8 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'LUPO.DEV | Systems Architect',
-  description: 'Specializing in high-performance backend systems, distributed architectures, and real-time mesh networks.',
+  title: 'Daniel Lupo | Backend & Full Stack Engineer',
+  description: 'Backend and Full Stack Software Engineer building APIs, relational data systems, and developer tools with Go, TypeScript, Python, and PostgreSQL.',
   icons: {
     icon: [
       {

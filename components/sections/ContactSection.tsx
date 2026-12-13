@@ -45,10 +45,10 @@ export default function ContactSection({ contactRef }: ContactSectionProps) {
             whileInView={{ opacity: 1 }}
             transition={{ duration: 0.4 }}
             viewport={{ once: true }}
-            className="font-mono text-zinc-500 text-[9px] mb-4 inline-flex items-center gap-4 uppercase tracking-wider"
+            className="font-mono text-zinc-400 text-[11px] mb-4 inline-flex items-center gap-4 uppercase tracking-wider"
           >
             <span className="w-8 h-[1px] bg-zinc-800" />
-            04 / CONNECT
+            05 / CONNECT
             <span className="w-8 h-[1px] bg-zinc-800" />
           </motion.div>
           <motion.h2
@@ -85,7 +85,7 @@ export default function ContactSection({ contactRef }: ContactSectionProps) {
                 <Mail size={18} strokeWidth={1.5} />
               </div>
               <div className="text-left flex-1">
-                <div className="font-mono text-[8px] uppercase tracking-wider text-zinc-500 mb-0.5">Email Protocol</div>
+                <div className="font-mono text-[10px] uppercase tracking-wider text-zinc-400 mb-0.5">Email</div>
                 <div className="text-base md:text-lg font-bold text-white tracking-tight">
                   daniellupo30@gmail.com
                 </div>
@@ -114,7 +114,7 @@ export default function ContactSection({ contactRef }: ContactSectionProps) {
                   <link.icon size={16} strokeWidth={1.5} />
                 </div>
                 <div>
-                  <div className="text-[7px] font-mono uppercase tracking-wider text-zinc-600">{link.label}</div>
+                  <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-400">{link.label}</div>
                   <div className="text-sm font-bold text-white tracking-tight">{link.name}</div>
                 </div>
               </div>

@@ -133,7 +133,7 @@ export default function ExperienceSection({ experienceRef, experiences }: Experi
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
             viewport={{ once: true }}
-            className="font-mono text-zinc-500 text-[9px] mb-4 flex items-center gap-4 uppercase tracking-wider"
+            className="font-mono text-zinc-400 text-[11px] mb-4 flex items-center gap-4 uppercase tracking-wider"
           >
             <span className="w-8 h-[1px] bg-zinc-800" />
             03 / EXPERIENCE
@@ -153,9 +153,9 @@ export default function ExperienceSection({ experienceRef, experiences }: Experi
             whileInView={{ opacity: 1 }}
             transition={{ duration: 0.4 }}
             viewport={{ once: true }}
-            className="text-zinc-500 font-mono text-[9px] uppercase tracking-wider max-w-sm"
+            className="text-zinc-400 font-mono text-[11px] uppercase tracking-wider max-w-md"
           >
-            Production environments where I&apos;ve engineered and shipped production-ready code at scale.
+            Software engineering, backend development, and technical consulting roles.
           </motion.p>
         </div>
 

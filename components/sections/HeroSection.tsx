@@ -31,7 +31,7 @@ export default function HeroSection({ heroRef, scrollToSection }: HeroSectionPro
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.4 }}
-              className="inline-flex items-center gap-2 px-3 py-1 bg-zinc-900 border border-zinc-800 rounded-full mb-6 font-mono text-[9px] uppercase tracking-wider text-zinc-400"
+              className="inline-flex items-center gap-2 px-3 py-1 bg-zinc-900 border border-zinc-800 rounded-full mb-6 font-mono text-[11px] uppercase tracking-wider text-zinc-300"
             >
               <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-pulse" />
               <span>Available for Full-time Roles // Remote</span>
@@ -42,8 +42,8 @@ export default function HeroSection({ heroRef, scrollToSection }: HeroSectionPro
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.4, delay: 0.1 }}
             >
-              <h1 className="text-6xl md:text-7xl xl:text-8xl font-black text-white mb-4 tracking-tighter leading-[0.9]">
-                LUPO<span className="text-zinc-700">.</span>
+              <h1 className="text-5xl sm:text-6xl md:text-7xl xl:text-8xl font-black text-white mb-4 tracking-tighter leading-[0.92]">
+                DANIEL LUPO<span className="text-zinc-700">.</span>
               </h1>
             </motion.div>
 
@@ -51,10 +51,10 @@ export default function HeroSection({ heroRef, scrollToSection }: HeroSectionPro
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.4, delay: 0.2 }}
-              className="max-w-xl text-lg md:text-xl text-zinc-400 font-light leading-relaxed tracking-tight mb-8"
+              className="max-w-xl text-lg md:text-xl text-zinc-300 font-light leading-relaxed tracking-tight mb-8"
             >
-              Software Engineer focused on <span className="text-white font-medium">high-performance backend systems</span>, 
-              distributed architectures, and developer tooling. Building reliable infrastructure designed to scale.
+              Software Engineer focused on <span className="text-white font-medium">backend APIs, relational data systems</span>, 
+              and full-stack applications. Building reliable software with Go, TypeScript, Python, and PostgreSQL.
             </motion.p>
 
             <motion.div
@@ -75,44 +75,10 @@ export default function HeroSection({ heroRef, scrollToSection }: HeroSectionPro
               <Button
                 variant="outline"
                 onClick={() => scrollToSection("contact")}
-                className="border-zinc-800 text-zinc-400 hover:text-white hover:bg-zinc-900 h-11 px-6 rounded-full text-xs font-semibold uppercase tracking-wider transition-colors duration-300"
+                className="border-zinc-800 text-zinc-300 hover:text-white hover:bg-zinc-900 h-11 px-6 rounded-full text-xs font-semibold uppercase tracking-wider transition-colors duration-300"
               >
                 Connect
               </Button>
-            </motion.div>
-
-            {/* Live Node Monitor Widget */}
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.4, delay: 0.4 }}
-              className="mt-8 p-4 bg-zinc-950/80 border border-zinc-900 rounded-2xl w-full max-w-md font-mono text-[10px] text-zinc-500 space-y-2.5 text-left"
-            >
-              <div className="flex justify-between items-center border-b border-zinc-900 pb-2">
-                <div className="flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-pulse" />
-                  <span className="text-zinc-300 font-semibold tracking-wider">LIVE NODE MONITOR</span>
-                </div>
-                <span className="text-zinc-700">US-EAST-1</span>
-              </div>
-              <div className="grid grid-cols-2 gap-x-4 gap-y-2">
-                <div className="space-y-0.5">
-                  <div className="text-zinc-600 tracking-wider">SYSTEM STATUS</div>
-                  <div className="text-emerald-400 font-medium tracking-tight">OPERATIONAL</div>
-                </div>
-                <div className="space-y-0.5">
-                  <div className="text-zinc-600 tracking-wider">API LATENCY</div>
-                  <div className="text-zinc-300 font-medium tracking-tight">~14ms</div>
-                </div>
-                <div className="space-y-0.5">
-                  <div className="text-zinc-600 tracking-wider">UPTIME</div>
-                  <div className="text-zinc-300 font-medium tracking-tight">99.99%</div>
-                </div>
-                <div className="space-y-0.5">
-                  <div className="text-zinc-600 tracking-wider">DEPLOYMENT</div>
-                  <div className="text-zinc-300 font-medium tracking-tight">STABLE // V1.2</div>
-                </div>
-              </div>
             </motion.div>
           </div>
 
@@ -127,7 +93,7 @@ export default function HeroSection({ heroRef, scrollToSection }: HeroSectionPro
               <div className="w-full h-full bg-[#080808] rounded-2xl overflow-hidden relative group">
                 <Image 
                   src="/me.jpg" 
-                  alt="Lupo Profile" 
+                  alt="Daniel Lupo profile photo" 
                   fill 
                   className="object-cover grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-95 transition-all duration-700 ease-out"
                 />
@@ -136,12 +102,12 @@ export default function HeroSection({ heroRef, scrollToSection }: HeroSectionPro
                 {/* Tech specifications minimal layout */}
                 <div className="absolute bottom-4 left-4 right-4 flex justify-between items-center">
                   <div className="flex flex-col gap-0.5">
-                    <span className="font-mono text-[9px] text-zinc-500 uppercase tracking-widest">ROLE</span>
-                    <span className="text-[11px] font-bold text-white uppercase tracking-tight">Backend Dev</span>
+                    <span className="font-mono text-[10px] text-zinc-400 uppercase tracking-widest">ROLE</span>
+                    <span className="text-xs font-bold text-white uppercase tracking-tight">Full Stack &amp; Backend</span>
                   </div>
                   <div className="flex flex-col items-end gap-0.5">
-                    <span className="font-mono text-[9px] text-zinc-500 uppercase tracking-widest">ENV</span>
-                    <span className="font-mono text-[10px] text-zinc-300 font-medium uppercase tracking-tight">GO / NODE</span>
+                    <span className="font-mono text-[10px] text-zinc-400 uppercase tracking-widest">STACK</span>
+                    <span className="font-mono text-[11px] text-zinc-200 font-medium uppercase tracking-tight">GO / TS / PY</span>
                   </div>
                 </div>
               </div>

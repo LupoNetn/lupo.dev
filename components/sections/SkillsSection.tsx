@@ -29,7 +29,7 @@ export default function SkillsSection({ skillsRef, skills }: SkillsSectionProps)
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
             viewport={{ once: true }}
-            className="font-mono text-zinc-500 text-[9px] mb-4 flex items-center gap-4 uppercase tracking-wider"
+            className="font-mono text-zinc-400 text-[11px] mb-4 flex items-center gap-4 uppercase tracking-wider"
           >
             <span className="w-8 h-[1px] bg-zinc-800" />
             02 / EXPERTISE
@@ -49,9 +49,9 @@ export default function SkillsSection({ skillsRef, skills }: SkillsSectionProps)
             whileInView={{ opacity: 1 }}
             transition={{ duration: 0.4 }}
             viewport={{ once: true }}
-            className="text-zinc-500 font-mono text-[9px] uppercase tracking-wider max-w-xs"
+            className="text-zinc-400 font-mono text-[11px] uppercase tracking-wider max-w-md"
           >
-            Technologies and protocols I use to build robust system foundations.
+            Technologies and protocols I use to build reliable backend and full-stack software.
           </motion.p>
         </div>
 

@@ -37,7 +37,7 @@ export default function ProjectsSection({ projectsRef, projects }: ProjectsSecti
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.4 }}
               viewport={{ once: true }}
-              className="font-mono text-zinc-500 text-[9px] mb-4 flex items-center gap-4 uppercase tracking-wider"
+              className="font-mono text-zinc-400 text-[11px] mb-4 flex items-center gap-4 uppercase tracking-wider"
             >
               <span className="w-8 h-[1px] bg-zinc-800" />
               04 / PROJECTS
@@ -60,8 +60,8 @@ export default function ProjectsSection({ projectsRef, projects }: ProjectsSecti
             viewport={{ once: true }}
             className="xl:pb-2"
           >
-            <p className="text-zinc-500 font-mono text-[9px] uppercase tracking-wider max-w-xs text-left xl:text-right">
-              Production-ready services built with computational efficiency, transactional safety, and robust APIs.
+            <p className="text-zinc-400 font-mono text-[11px] uppercase tracking-wider max-w-sm text-left xl:text-right">
+              Backend systems and developer infrastructure built to explore concurrency, ledgers, signaling, and async delivery.
             </p>
           </motion.div>
         </div>

@@ -31,9 +31,11 @@ export default function Navigation({
         className="bg-zinc-950/90 backdrop-blur-md border border-zinc-900 max-w-4xl w-full px-4 md:px-6 py-2.5 rounded-full flex justify-between items-center"
       >
         {/* Logo/Name */}
-        <div
+        <button
+          type="button"
           className="flex items-center gap-2 cursor-pointer group"
           onClick={() => scrollToSection("home")}
+          aria-label="Scroll to top"
         >
           <div className="w-6 h-6 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center transition-colors duration-300 group-hover:border-zinc-700">
             <Cpu size={12} className="text-zinc-400 group-hover:text-white transition-colors duration-300" />
@@ -41,7 +43,7 @@ export default function Navigation({
           <div className="font-mono text-xs tracking-tight">
             <span className="text-zinc-100 font-semibold uppercase tracking-wider">LUPO.DEV</span>
           </div>
-        </div>
+        </button>
 
         {/* Desktop Menu Links */}
         <div className="hidden md:flex items-center gap-1">
@@ -49,10 +51,10 @@ export default function Navigation({
             <button
               key={item}
               onClick={() => scrollToSection(item.toLowerCase())}
-              className={`font-mono text-[9px] uppercase tracking-wider transition-all duration-300 px-4 py-1.5 rounded-full relative ${
+              className={`font-mono text-[11px] uppercase tracking-wider transition-all duration-300 px-4 py-1.5 rounded-full relative ${
                 activeSection === item.toLowerCase()
                   ? "text-white"
-                  : "text-zinc-500 hover:text-zinc-300"
+                  : "text-zinc-400 hover:text-zinc-200"
               }`}
             >
               {item}
@@ -71,7 +73,7 @@ export default function Navigation({
         <div className="hidden md:block">
           <button 
             onClick={() => scrollToSection("contact")}
-            className="px-4 py-1.5 border border-zinc-800 text-zinc-400 hover:text-white hover:border-zinc-700 font-mono text-[9px] uppercase tracking-wider rounded-full transition-all duration-300"
+            className="px-4 py-1.5 border border-zinc-800 text-zinc-300 hover:text-white hover:border-zinc-700 font-mono text-[11px] uppercase tracking-wider rounded-full transition-all duration-300"
           >
             Connect
           </button>
@@ -80,6 +82,8 @@ export default function Navigation({
         {/* Mobile Menu Button */}
         <button
           onClick={() => setIsMenuOpen(!isMenuOpen)}
+          aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+          aria-expanded={isMenuOpen}
           className="md:hidden w-8 h-8 flex items-center justify-center rounded-full bg-zinc-900 border border-zinc-800 text-zinc-400 hover:text-white transition-colors"
         >
           {isMenuOpen ? <X size={16} /> : <Menu size={16} />}

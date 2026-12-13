@@ -28,7 +28,7 @@ export default function SkillCard({ skill, index }: SkillCardProps) {
         </div>
         
         <div className="space-y-0.5 text-left">
-          <div className="font-mono text-[8px] uppercase tracking-wider text-zinc-500">
+          <div className="font-mono text-[11px] uppercase tracking-wider text-zinc-400">
             {skill.category}
           </div>
           <h3 className="text-sm font-bold text-white transition-colors duration-200">

@@ -12,19 +12,19 @@ export default function AboutSection({ aboutRef }: AboutSectionProps) {
     {
       icon: Server,
       title: "Backend Engineering",
-      description: "Building resilient APIs, learning scalable backend architecture, and exploring high-performance concurrency with Go.",
+      description: "Designing and building REST APIs, core business logic, and concurrent services in Go, TypeScript, and Python.",
       color: "zinc"
     },
     {
       icon: Cpu,
       title: "Databases & Caching",
-      description: "Working hands-on with PostgreSQL and Redis, while learning how modern backend systems manage and optimize data flows.",
+      description: "Working hands-on with PostgreSQL, SQL schema design, indexing, connection pooling, and Redis caching to keep data access fast and reliable.",
       color: "zinc"
     },
     {
       icon: Database,
       title: "Infrastructure & Tooling",
-      description: "Leveraging Git and modern backend workflows to consistently ship solid projects. I have a deep, growing interest in engineering developer tools and core infrastructure platforms.",
+      description: "Applying clean architecture, Git workflows, and asynchronous job queues to build maintainable software and developer tooling.",
       color: "zinc"
     },
   ]
@@ -44,7 +44,7 @@ export default function AboutSection({ aboutRef }: AboutSectionProps) {
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.4 }}
                 viewport={{ once: true }}
-                className="font-mono text-zinc-500 text-[9px] mb-4 flex items-center gap-4 uppercase tracking-wider"
+                className="font-mono text-zinc-400 text-[11px] mb-4 flex items-center gap-4 uppercase tracking-wider"
               >
                 <span className="w-8 h-[1px] bg-zinc-800" />
                 01 / ABOUT
@@ -93,7 +93,7 @@ export default function AboutSection({ aboutRef }: AboutSectionProps) {
                     </div>
                     <div className="space-y-1">
                       <h3 className="text-lg font-bold text-white tracking-tight">{item.title}</h3>
-                      <p className="text-zinc-500 text-sm leading-relaxed font-light">{item.description}</p>
+                      <p className="text-zinc-400 text-sm leading-relaxed font-normal">{item.description}</p>
                     </div>
                   </div>
                 </div>

@@ -12,20 +12,19 @@ export default function Footer() {
         <div className="flex flex-col items-center sm:items-start gap-1">
           <div className="flex items-center gap-2">
             <Cpu size={12} className="text-zinc-400" />
-            <span className="font-mono text-[10px] uppercase tracking-wider text-zinc-300 font-medium">LUPO.DEV</span>
+            <span className="font-mono text-xs uppercase tracking-wider text-zinc-300 font-medium">LUPO.DEV</span>
           </div>
-          <p className="text-zinc-500 font-mono text-[9px] uppercase tracking-wider">
-            Backend Software Engineer
+          <p className="text-zinc-400 font-mono text-[11px] uppercase tracking-wider">
+            Daniel Lupo — Software Engineer
           </p>
         </div>
 
         <div className="flex flex-col items-center sm:items-end gap-1">
-          <div className="flex items-center gap-2">
-            <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-pulse" />
-            <span className="font-mono text-[9px] uppercase tracking-wider text-zinc-400">System Live // US-East-1</span>
-          </div>
-          <p className="text-zinc-600 font-mono text-[9px] uppercase tracking-wider">
-            © {currentYear} LUPO.
+          <p className="text-zinc-400 font-mono text-[11px] uppercase tracking-wider">
+            Built with Next.js &amp; TypeScript
+          </p>
+          <p className="text-zinc-500 font-mono text-[11px] uppercase tracking-wider">
+            © {currentYear} Daniel Lupo.
           </p>
         </div>
       </div>

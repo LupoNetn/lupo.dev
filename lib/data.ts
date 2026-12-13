@@ -45,31 +45,30 @@ export interface Experience {
 
 export const skills: Skill[] = [
   { name: "Go", icon: Cpu, category: "Languages", color: "from-blue-500 to-indigo-600" },
-  { name: "Python", icon: Code2, category: "Languages", color: "from-yellow-500 to-amber-600" },
-  { name: "Node.js", icon: Zap, category: "Languages", color: "from-green-500 to-emerald-600" },
   { name: "TypeScript", icon: Code2, category: "Languages", color: "from-blue-400 to-cyan-500" },
+  { name: "Python", icon: Code2, category: "Languages", color: "from-yellow-500 to-amber-600" },
+  { name: "Node.js", icon: Zap, category: "Runtime", color: "from-green-500 to-emerald-600" },
   { name: "PostgreSQL", icon: Database, category: "Databases", color: "from-blue-600 to-cyan-700" },
-  { name: "Redis", icon: Database, category: "Databases", color: "from-red-500 to-rose-600" },
-  { name: "NestJS", icon: Layers, category: "Frameworks", color: "from-red-500 to-rose-600" },
-  { name: "FastAPI", icon: Zap, category: "Frameworks", color: "from-teal-400 to-emerald-500" },
-  { name: "WebSockets", icon: Globe, category: "Protocols & Arch", color: "from-purple-500 to-indigo-600" },
-  { name: "Git", icon: GitBranch, category: "Tools", color: "from-orange-500 to-amber-600" },
-  { name: "GitHub", icon: Globe, category: "Tools", color: "from-gray-600 to-zinc-800" },
+  { name: "SQL", icon: Database, category: "Databases", color: "from-sky-500 to-blue-600" },
+  { name: "Redis", icon: Database, category: "Caching & Queues", color: "from-red-500 to-rose-600" },
+  { name: "Express", icon: Layers, category: "Frameworks", color: "from-zinc-500 to-zinc-700" },
+  { name: "WebSockets", icon: Globe, category: "Protocols", color: "from-purple-500 to-indigo-600" },
+  { name: "Git", icon: GitBranch, category: "Workflows", color: "from-orange-500 to-amber-600" },
 ]
 
 export const experiences: Experience[] = [
   {
-    id: 3,
-    company: "HNG",
-    role: "Backend Engineering Intern",
-    period: "Jan 1, 2025 — Feb 2025",
+    id: 2,
+    company: "Exquis App Factory",
+    role: "Full Stack Software Engineer",
+    period: "Sep 2026 — Present",
     description:
-      "Backend engineering, relational database architecture, REST API development, and query performance optimization.",
+      "Full-stack engineering, backend systems, and technical consulting across internal products and client engagements.",
     longDescription:
-      "Engineered and wired REST API endpoints to backend services and relational database operations in PostgreSQL, implementing request validation, business logic, and structured error handling. Focused on database performance and reliability—designing schemas, managing migrations and data relationships, applying indexing and query optimization, and implementing connection pooling and caching strategies to reduce repetitive queries and improve response times. Troubleshot API bottlenecks and contributed to engineering tasks using modular architecture, clean code principles, and collaborative Git workflows.",
-    tech: ["PostgreSQL", "SQL", "REST APIs", "Git"],
+      "Engineering internal tools, applications, and backend systems using Go, Python, and TypeScript—developing REST APIs, implementing core business logic, and debugging complex technical issues across internal software products and engineering workflows. Beyond hands-on development, I participate in technical consulting calls to translate client requirements into practical engineering solutions and conduct technical interviews to evaluate software engineering candidates.",
+    tech: ["Go", "Python", "TypeScript"],
     link: "",
-    category: "Backend Engineering",
+    category: "Full Stack & Consulting",
   },
   {
     id: 1,
@@ -84,17 +83,17 @@ export const experiences: Experience[] = [
     category: "Frontend Development",
   },
   {
-    id: 2,
-    company: "Exquis App Factory",
-    role: "Full Stack Software Engineer",
-    period: "Sep 2026 — Present",
+    id: 3,
+    company: "HNG",
+    role: "Backend Engineering Intern",
+    period: "Jan 1, 2025 — Feb 2025",
     description:
-      "Full-stack engineering, backend systems, and technical consulting across internal products and client engagements.",
+      "Backend engineering, relational database architecture, REST API development, and query performance optimization.",
     longDescription:
-      "Engineering internal tools, applications, and backend systems using Go, Python, and TypeScript—developing APIs, implementing core business logic, and debugging complex technical issues across internal software products and engineering workflows. Beyond hands-on development, I participate in technical consulting calls to translate client requirements into practical solutions, conduct technical interviews to evaluate engineering candidates, and refine technical CVs to align candidate experience with role requirements.",
-    tech: ["Go", "Python", "TypeScript"],
+      "Engineered and wired REST API endpoints to backend services and relational database operations in PostgreSQL, implementing request validation, business logic, and structured error handling. Focused on database performance and reliability—designing schemas, managing migrations and data relationships, applying indexing and query optimization, and implementing connection pooling and caching strategies to reduce repetitive queries and improve response times. Troubleshot API bottlenecks and contributed to engineering tasks using modular architecture, clean code principles, and collaborative Git workflows.",
+    tech: ["PostgreSQL", "SQL", "REST APIs", "Caching"],
     link: "",
-    category: "Full Stack & Consulting",
+    category: "Backend Engineering",
   },
 ]
 
